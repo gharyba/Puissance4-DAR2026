@@ -1,0 +1,7 @@
+target/
+.idea/
+.vscode/
+*.class
+/TP7_JMS/
+/maquettes/
+/DAR-Mini-projet-Puissance-4*.mp4
